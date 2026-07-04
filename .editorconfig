@@ -1,0 +1,4 @@
+﻿[*.cs]
+
+# CS1762: A reference was created to embedded interop assembly because of an indirect assembly reference
+dotnet_diagnostic.CS1762.severity = silent
